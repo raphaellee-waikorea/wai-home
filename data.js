@@ -2,6 +2,16 @@
 const ALL_DATA   = {
   "cur_task": [
     {
+      "title": "AI 코드 검토 및 검토 결과 보고서 초안 작성 실증",
+      "contents": "• AI 코드 검토 및 실적 보고서 작성 자동화 PoC\r\n  • React·Spring Boot 기반 소스 코드 품질 검토 기능 개발\r\n  • 실적 보고에 필요한 내부 업무 자료 검색 기능 구현\r\n  • 주간·월간 실적 보고서 초안 생성 AI Agent 개발",
+      "start_month": "2026-08",
+      "end_month": "2026-12",
+      "comp_mngt": "이콜트리",
+      "comp_exec": "",
+      "kewards": "제조, 코드 품질, 보고서 자동화, AI Agent, PoC",
+      "image": "task/01-sk-hynix.png"
+    },
+    {
       "title": "AI 에이전트를 활용한 의심거래보고서 초안 작성",
       "contents": "• AI Agent 기반 의심거래보고서 초안 작성 자동화\r\n  • 주요 탐지 규칙 5개에 대한 보고서 작성 절차 설계\r\n  • 기존 자금세탁방지 시스템과 AI Agent 연계\r\n  • 탐지 결과를 활용한 STR 보고서 초안 생성 기능 구현",
       "start_month": "2026-10",
