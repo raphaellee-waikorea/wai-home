@@ -2,6 +2,16 @@
 const ALL_DATA   = {
   "cur_task": [
     {
+      "title": "내부회계 증빙 검토 및 이상거래 탐지",
+      "contents": "• 내부회계 운영평가 및 이상거래 탐지 AI 구축\r\n  • 위험·통제 매트릭스(RCM) 기반 증빙 검토 기준 설계\r\n  • 통제 항목별 증빙자료 검수 기능 개발\r\n  • 카드 거래 전수 점검 및 이상거래 탐지 모델 개발",
+      "start_month": "2026-10",
+      "end_month": "2027-04",
+      "comp_mngt": "안진Deloitte",
+      "comp_exec": "",
+      "kewards": "금융, 컴플라이언스, 증권, 내부회계통제, 이상거래 탐지, AI Agent, LLM, 분류모델, 비지도모델, 비즈니스 Rule",
+      "image": "task/yuanta-securities.png"
+    },
+    {
       "id": 1,
       "title": "통합 모델링 고도화",
       "contents": "• 수요예측 모델 정비 및 모델 선택 자동화\r\n  • 제품별·국가별 수요예측 모델 현황 분석\r\n  • 예측 결과 비교 및 최적 모델 선택 알고리즘 개발\r\n  • 단계별 검증 항목 정의 및 모니터링 시스템 구축",
