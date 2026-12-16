@@ -2,6 +2,16 @@
 const ALL_DATA   = {
   "cur_task": [
     {
+      "title": "AI 에이전트를 활용한 의심거래보고서 초안 작성",
+      "contents": "• AI Agent 기반 의심거래보고서 초안 작성 자동화\r\n  • 주요 탐지 규칙 5개에 대한 보고서 작성 절차 설계\r\n  • 기존 자금세탁방지 시스템과 AI Agent 연계\r\n  • 탐지 결과를 활용한 STR 보고서 초안 생성 기능 구현",
+      "start_month": "2026-10",
+      "end_month": "2027-02",
+      "comp_mngt": "지티원",
+      "comp_exec": "",
+      "kewards": "금융, 컴플라이언스, 분류모델, 자금세탁방지(AML), STR, AI Agent",
+      "image": "task/jb-bank.png"
+    },
+    {
       "title": "내부회계 증빙 검토 및 이상거래 탐지",
       "contents": "• 내부회계 운영평가 및 이상거래 탐지 AI 구축\r\n  • 위험·통제 매트릭스(RCM) 기반 증빙 검토 기준 설계\r\n  • 통제 항목별 증빙자료 검수 기능 개발\r\n  • 카드 거래 전수 점검 및 이상거래 탐지 모델 개발",
       "start_month": "2026-10",
