@@ -2,16 +2,6 @@
 const ALL_DATA   = {
   "cur_task": [
     {
-      "title": "AI 코드 검토와 업무보고서 초안 작성 실증",
-      "contents": "• AI 코드 검토 및 실적 보고서 작성 자동화 PoC\r\n  • React·Spring Boot 기반 소스 코드 품질 검토 기능 개발\r\n  • 실적 보고에 필요한 내부 업무 자료 검색 기능 구현\r\n  • 주간·월간 실적 보고서 초안 생성 AI Agent 개발",
-      "start_month": "2026-08",
-      "end_month": "2026-12",
-      "comp_mngt": "이콜트리",
-      "comp_exec": "",
-      "kewards": "제조, 코드 품질, 보고서 자동화, AI Agent, PoC",
-      "image": "task/sk-hynix.png"
-    },
-    {
       "title": "AI 에이전트를 활용한 의심거래보고서 초안 작성",
       "contents": "• AI Agent 기반 의심거래보고서 초안 작성 자동화\r\n  • 주요 탐지 규칙 5개에 대한 보고서 작성 절차 설계\r\n  • 기존 자금세탁방지 시스템과 AI Agent 연계\r\n  • 탐지 결과를 활용한 STR 보고서 초안 생성 기능 구현",
       "start_month": "2026-10",
@@ -19,7 +9,7 @@ const ALL_DATA   = {
       "comp_mngt": "지티원",
       "comp_exec": "",
       "kewards": "금융, 컴플라이언스, 분류모델, 자금세탁방지(AML), STR, AI Agent",
-      "image": "task/jb-bank.png"
+      "image": "task/02-jb-bank.png"
     },
     {
       "title": "내부회계 증빙 검토 및 이상거래 탐지",
@@ -29,40 +19,40 @@ const ALL_DATA   = {
       "comp_mngt": "안진Deloitte",
       "comp_exec": "",
       "kewards": "금융, 컴플라이언스, 증권, 내부회계통제, 이상거래 탐지, AI Agent, LLM, 분류모델, 비지도모델, 비즈니스 Rule",
-      "image": "task/yuanta-securities.png"
+      "image": "task/03-yuanta-securities.png"
     },
     {
       "id": 1,
       "title": "통합 모델링 고도화",
-      "contents": "• 수요예측 모델 정비 및 모델 선택 자동화\r\n  • 제품별·국가별 수요예측 모델 현황 분석\r\n  • 예측 결과 비교 및 최적 모델 선택 알고리즘 개발\r\n  • 단계별 검증 항목 정의 및 모니터링 시스템 구축",
+      "contents": "• 내부회계 운영평가 및 이상거래 탐지 AI 구축\r\n  • 위험·통제 매트릭스(RCM) 기반 증빙 검토 기준 설계\r\n  • 통제 항목별 증빙자료 검수 기능 개발\r\n  • 카드 거래 전수 점검 및 이상거래 탐지 모델 개발",
       "start_month": "2026-04",
       "end_month": "2026-11",
       "comp_mngt": "안진Deloitte",
       "comp_exec": "퀀텀AI",
       "kewards": "제조, 모델선택, 시계열모델, 강화학습, 최적화",
-      "image": "task/img_1788796777187.png"
+      "image": "task/04-samsung.png"
     },
     {
       "id": 6,
       "title": "자금세탁방지 시스템 고도화",
-      "contents": "• 의심거래보고(STR) 대상 선별 모델 개발\r\n  • 고객 거래내역 분석 및 의심거래 유형 분류\r\n  • 불균형 데이터 기반 거래별 위험도 산출\r\n  • 모델 자동 재학습 및 운영·후보 모델 성능 비교\r\n  • 의심거래 선별 결과와 업무 시스템 연계",
+      "contents": "• 수요예측 모델 정비 및 모델 선택 자동화\r\n  • 제품별·국가별 수요예측 모델 현황 분석\r\n  • 예측 결과 비교 및 최적 모델 선택 알고리즘 개발\r\n  • 단계별 검증 항목 정의 및 모니터링 시스템 구축",
       "start_month": "2026-09",
       "end_month": "2027-03",
       "comp_mngt": "안진Deloitte",
       "comp_exec": "지티원",
       "kewards": "금융, 컴플라이언스, 분류모델, 자금세탁방지(AML)",
-      "image": "task/img_1788796789746.jpg"
+      "image": "task/05-ibk.png"
     },
     {
       "id": 7,
       "title": "자금세탁방지 시스템 고도화",
-      "contents": "• 증권 거래 기반 의심거래 위험도 평가 모델 구축\r\n  • 고객별 거래 패턴 분석 및 의심거래 특성 도출\r\n  • STR 보고 대상 선별을 위한 확률 예측 모델 개발\r\n  • 신규 거래 데이터 기반 모델 재학습 자동화\r\n  • 기존 모델과 후보 모델 비교 및 운영 모델 선정",
+      "contents": "• 의심거래보고(STR) 대상 선별 모델 개발\r\n  • 고객 거래내역 분석 및 의심거래 유형 분류\r\n  • 불균형 데이터 기반 거래별 위험도 산출\r\n  • 모델 자동 재학습 및 운영·후보 모델 성능 비교\r\n  • 의심거래 선별 결과와 업무 시스템 연계",
       "start_month": "2026-09",
       "end_month": "2027-03",
       "comp_mngt": "지티원",
       "comp_exec": "",
       "kewards": "금융, 컴플라이언스, 분류모델, 자금세탁방지(AML)",
-      "image": "task/shinhansec.jpg"
+      "image": "task/06-shinhansec.png"
     }
   ],
   "cmpt_task": [
