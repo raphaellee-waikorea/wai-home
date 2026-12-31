@@ -32,20 +32,9 @@ const ALL_DATA   = {
       "image": "task/03-yuanta-securities.png"
     },
     {
-      "id": 1,
-      "title": "통합 모델링 고도화",
-      "contents": "• 내부회계 운영평가 및 이상거래 탐지 AI 구축\r\n  • 위험·통제 매트릭스(RCM) 기반 증빙 검토 기준 설계\r\n  • 통제 항목별 증빙자료 검수 기능 개발\r\n  • 카드 거래 전수 점검 및 이상거래 탐지 모델 개발",
-      "start_month": "2026-04",
-      "end_month": "2026-11",
-      "comp_mngt": "안진Deloitte",
-      "comp_exec": "퀀텀AI",
-      "kewards": "제조, 모델선택, 시계열모델, 강화학습, 최적화",
-      "image": "task/04-samsung.png"
-    },
-    {
       "id": 6,
       "title": "자금세탁방지 시스템 고도화",
-      "contents": "• 수요예측 모델 정비 및 모델 선택 자동화\r\n  • 제품별·국가별 수요예측 모델 현황 분석\r\n  • 예측 결과 비교 및 최적 모델 선택 알고리즘 개발\r\n  • 단계별 검증 항목 정의 및 모니터링 시스템 구축",
+      "contents": "• 의심거래보고(STR) 대상 선별 모델 개발\r\n  • 고객 거래내역 분석 및 의심거래 유형 분류\r\n  • 불균형 데이터 기반 거래별 위험도 산출\r\n  • 모델 자동 재학습 및 운영·후보 모델 성능 비교\r\n  • 의심거래 선별 결과와 업무 시스템 연계",
       "start_month": "2026-09",
       "end_month": "2027-03",
       "comp_mngt": "안진Deloitte",
@@ -66,6 +55,17 @@ const ALL_DATA   = {
     }
   ],
   "cmpt_task": [
+    {
+      "id": 1,
+      "title": "통합 모델링 고도화",
+      "contents": "• 수요예측 모델 정비 및 모델 선택 자동화\r\n  • 제품별·국가별 수요예측 모델 현황 분석\r\n  • 예측 결과 비교 및 최적 모델 선택 알고리즘 개발",
+      "start_month": "2026-04",
+      "end_month": "2026-11",
+      "comp_mngt": "안진Deloitte",
+      "comp_exec": "퀀텀AI",
+      "kewards": "제조, 모델선택, 시계열모델, 강화학습, 최적화",
+      "image": "task/04-samsung.png"
+    },
     {
       "id": 5,
       "title": "AI 기반 책무 시스템 고도화",
